@@ -3,331 +3,260 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Électricien Marseille - Voltsystem - Installations, Domotique, Alarme</title>
-    <meta name="description" content="Électricien professionnel à Marseille. Installation électrique, domotique, alarmes, bornes de recharge. Devis gratuit, intervention rapide.">
-    <meta name="keywords" content="électricien Marseille, installation électrique, domotique, alarme Marseille, borne recharge, NF C 15-100">
+    <title>Alarme et vidéosurveillance à Marseille - Voltsystem | Installation haut de gamme</title>
+    <meta name="description" content="Installateur d'alarmes et de vidéosurveillance haut de gamme à Marseille : matériel français NF&amp;A2P, télésurveillance 24h/24, installation sans fil sans dégradation. Devis gratuit.">
     <link rel="canonical" href="https://voltsystem.fr/">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 
-    <meta property="og:title" content="Électricien Marseille - Voltsystem">
-    <meta property="og:description" content="Services électriques spécialisés à Marseille : installations, domotique, alarme, bornes de recharge.">
-    <meta property="og:image" content="https://voltsystem.fr/images/hero-main.jpg">
+    <meta property="og:title" content="Alarme et vidéosurveillance à Marseille - Voltsystem | Installation haut de gamme">
+    <meta property="og:description" content="Installateur d'alarmes et de vidéosurveillance haut de gamme à Marseille : matériel français NF&amp;A2P, télésurveillance 24h/24, installation sans fil sans dégradation. Devis gratuit.">
+    <meta property="og:image" content="https://voltsystem.fr/images/alarme-marseille.jpg">
     <meta property="og:url" content="https://voltsystem.fr/">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
 
-    <!-- Google Analytics (décommenter et renseigner votre ID pour l'activer) -->
-    <!--
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'VOTRE_ID_ANALYTICS');
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Voltsystem",
+      "description": "Installation et maintenance de systèmes d'alarme et de vidéosurveillance haut de gamme, télésurveillance, à Marseille et alentours.",
+      "url": "https://voltsystem.fr/",
+      "telephone": "+33670234074",
+      "email": "contact@voltsystem.fr",
+      "areaServed": "Marseille et alentours",
+      "address": { "@type": "PostalAddress", "addressLocality": "Marseille", "addressRegion": "Provence-Alpes-Côte d'Azur", "addressCountry": "FR" }
+    }
     </script>
-    -->
 </head>
-
 <body>
-    <!-- Navigation -->
     <nav>
         <div class="nav-container">
-            <div class="logo">
-		<img src="assets/logo.png" alt="logo principal" class="logo-main" onerror="this.style.display='none';">
+            <a class="logo" href="index.html" aria-label="Voltsystem - Accueil">
+                <img src="assets/logo.png" alt="" class="logo-main" onerror="this.style.display='none';">
                 <img src="assets/logo-entreprise.png" alt="Voltsystem" class="logo-entreprise" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
                 <span class="logo-text">Voltsystem</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#" onclick="showPage('home')">Accueil</a></li>
-                <li><a href="#" onclick="showPage('installations')">Installations</a></li>
-                <li><a href="#" onclick="showPage('domotique')">Domotique</a></li>
-                <li><a href="#" onclick="showPage('alarme')">Sécurité</a></li>
-                <li><a href="#" onclick="showPage('bornes')">Bornes de Recharge</a></li>
-                <li><a href="#contact">Contact</a></li>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="alarme-video-surveillance/">Alarme &amp; Vidéosurveillance</a></li>
+                <li><a href="alarme-marseille/">Alarme Marseille</a></li>
+                <li><a href="electricite/">Électricité &amp; Domotique</a></li>
+                <li><a href="index.html#contact" class="nav-cta">Devis gratuit</a></li>
             </ul>
-            <div class="mobile-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button class="mobile-menu" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </nav>
 
-    <!-- Page d'accueil -->
-    <div id="home" class="page-content active">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-image-placeholder">
-                <img src="images/hero-main.jpg" alt="Électricien professionnel au travail" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                <div class="placeholder-text">
-                    📸 Emplacement pour photo principale<br>
-                    Nom du fichier : hero-main.jpg<br>
-                    (Dimensions : 300x200px)
-                </div>
-            </div>
+    <main>
+        <!-- Hero -->
+        <section class="hero hero-sec">
+            <div class="hero-sec-bg" style="background-image: url('images/alarme-marseille.jpg');" role="img" aria-label="Villa protégée par un système d'alarme haut de gamme à Marseille"></div>
             <div class="hero-content">
-                <h1>Électricien Professionnel</h1>
-                <p>Spécialiste en installations électriques, domotique et solutions énergétiques modernes. Devis gratuit. Intervention rapide.</p>
-                <a href="#services" class="cta-button">Découvrir nos services</a>
+                <p class="eyebrow">Installateur spécialisé · Marseille et alentours</p>
+                <h1>Alarme et vidéosurveillance haut de gamme</h1>
+                <p class="hero-lead">Protégez votre domicile avec des systèmes sans fil de marque française, certifiés NF&amp;A2P et reliés à une télésurveillance 24h/24. Installation propre, discrète et sans travaux.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="cta-button">Étude de sécurité gratuite</a>
+                    <a href="alarme-video-surveillance/" class="cta-secondary">Découvrir nos solutions</a>
+                </div>
             </div>
         </section>
 
-        <!-- Services Section -->
+        <!-- Bandeau de confiance -->
+        <section class="trust-strip" aria-label="Nos garanties">
+            <ul class="trust-list">
+                <li>✔ Marques françaises haut de gamme</li>
+                <li>✔ Certification NF&amp;A2P</li>
+                <li>✔ Télésurveillance 24h/24</li>
+                <li>✔ Sans fil, zéro dégradation</li>
+            </ul>
+        </section>
+
+        <!-- Arguments -->
         <section id="services" class="services">
             <div class="container">
-                <h2 class="section-title">Nos Services Spécialisés</h2>
+                <h2 class="section-title">Pourquoi nous confier votre sécurité</h2>
+                <p class="section-intro">Notre métier, c'est la protection des personnes et des biens. Voici ce qui fait la différence.</p>
                 <div class="services-grid">
-                    <div class="service-card" onclick="showPage('installations')">
-                        <div class="service-icon">⚡</div>
-                        <h3>Installations Électriques</h3>
-                        <p>Installations conformes NF C 15-100, rénovations et mises en conformité pour votre sécurité et tranquillité d'esprit.</p>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/marque-francaise.jpg" alt="Logo Fabriqué en France" loading="lazy"></div>
+                        <h3>Produits haut de gamme, marque française</h3>
+                        <p>Installation et maintenance de matériels haut de gamme de marques françaises : des équipements éprouvés, pensés pour durer, avec un suivi sérieux après la pose.</p>
                     </div>
-                    <div class="service-card" onclick="showPage('domotique')">
-                        <div class="service-icon">🏠</div>
-                        <h3>Domotique et Maison Connectée</h3>
-                        <p>Transformez votre habitation en maison intelligente avec nos solutions domotiques sur mesure et connectées.</p>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/telesurveillance.jpg" alt="Opérateur de télésurveillance devant ses écrans" loading="lazy"></div>
+                        <h3>Télésurveillance 24h/24</h3>
+                        <p>Des opérateurs certifiés traitent chaque alerte jour et nuit. Levée de doute, envoi d'un agent sur place et alerte des forces de l'ordre si nécessaire.</p>
                     </div>
-                    <div class="service-card" onclick="showPage('alarme')">
-                        <div class="service-icon">🔒</div>
-                        <h3>Systèmes d'Alarme et Sécurité</h3>
-                        <p>Protection complète de votre domicile avec des systèmes d'alarme modernes et fiables, installation et maintenance.</p>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/sans-fil.jpg" alt="Symbole de la technologie sans fil" loading="lazy"></div>
+                        <h3>Zéro dégradation</h3>
+                        <p>Technologie sans fil : aucune saignée dans les murs, aucune goulotte apparente. Vos murs et votre décoration restent intacts.</p>
                     </div>
-                    <div class="service-card" onclick="showPage('bornes')">
-                        <div class="service-icon">🔋</div>
-                        <h3>Bornes de Recharge</h3>
-                        <p>Installation de bornes de recharge pour véhicules électriques, solutions résidentielles et professionnelles.</p>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/integration-interieure.png" alt="Illustration de décoration intérieure : vase et lampe" loading="lazy"></div>
+                        <h3>Intégration discrète</h3>
+                        <p>Détecteurs, sirènes et caméras au design compact, adaptés à la décoration intérieure. La sécurité sans le look « bunker ».</p>
+                    </div>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/fiabilite.png" alt="Symbole de fiabilité : médaille et poignée de main" loading="lazy"></div>
+                        <h3>Fiabilité et pilotage</h3>
+                        <p>Matériel professionnel anti-brouillage, levée de doute vidéo instantanée et contrôle complet depuis votre smartphone.</p>
+                    </div>
+                    <div class="service-card pillar">
+                        <div class="feature-logo"><img src="images/logos/nf-a2p.jpg" alt="Logo NF A2P par AFNOR Certification" loading="lazy"></div>
+                        <h3>Certification NF&amp;A2P</h3>
+                        <p>Marque de qualité française, exigée par la plupart des assurances. Elle garantit la fiabilité et la résistance des équipements de sécurité.</p>
                     </div>
                 </div>
             </div>
         </section>
-    </div>
 
-    <!-- Page Installations Électriques -->
-    <div id="installations" class="page-content">
-        <div class="container">
-            <a href="#" onclick="showPage('home')" class="back-button">← Retour à l'accueil</a>
-            <div class="page-header">
-                <h1>Installations Électriques</h1>
-                <p>Conformité NF C 15-100 garantie - Sécurité et qualité professionnelle</p>
-            </div>
-            <div class="service-detail">
-                <div class="image-container">
-                    <img src="images/installations.jpg" alt="Installation électrique professionnelle" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="placeholder-text">
-                        📸 Photo : Installation électrique professionnelle<br>
-                        Nom du fichier : installations.jpg<br>
-                        Exemple : Tableau électrique moderne, câblage soigné<br>
-                        (Dimensions recommandées : 1200x300px)
-                    </div>
+        <section class="split-section phone-section">
+            <div class="container split">
+                <div class="split-image phone">
+                    <img src="images/realisations/application-smartphone.jpg" alt="Application smartphone de pilotage de l'alarme : activation totale, groupes d'alarme et marches partielles" loading="lazy">
                 </div>
-                <h2>Installations Électriques Professionnelles</h2>
-                <p>Fort de plusieurs années d'expérience, je réalise toutes vos installations électriques dans le respect strict de la norme NF C 15-100. Cette norme française garantit la sécurité des installations électriques dans les locaux d'habitation.</p>
-                
-                <div class="service-features">
-                    <div class="feature">
-                        <h4>Installations Neuves</h4>
-                        <p>Conception et réalisation complète de votre installation électrique pour constructions neuves.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Rénovations</h4>
-                        <p>Modernisation de vos installations existantes selon les normes actuelles.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Mises en Conformité</h4>
-                        <p>Diagnostic et mise en conformité NF C 15-100 pour votre sécurité.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Tableaux Électriques</h4>
-                        <p>Installation et remplacement de tableaux électriques modernes et sécurisés.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Prises et Éclairages</h4>
-                        <p>Installation de prises, interrupteurs et points lumineux selon vos besoins.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Diagnostic Électrique</h4>
-                        <p>Contrôle complet de votre installation avec rapport détaillé.</p>
-                    </div>
+                <div class="split-text">
+                    <h2>Votre alarme dans la poche</h2>
+                    <p>Activez ou désactivez votre système, choisissez vos groupes d'alarme (rez-de-chaussée, étage, garage, jardin), lancez une marche partielle et consultez vos vidéos, où que vous soyez.</p>
+                    <p>Un contrôle complet depuis votre smartphone, avec une prise en main simple.</p>
+                    <a href="alarme-video-surveillance/#video" class="cta-button">Voir la vidéosurveillance</a>
                 </div>
-                <p style="margin-top: 2rem;"><strong>Garantie :</strong> Toutes nos installations sont garanties et accompagnées du certificat de conformité obligatoire.</p>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Page Domotique -->
-    <div id="domotique" class="page-content">
-        <div class="container">
-            <a href="#" onclick="showPage('home')" class="back-button">← Retour à l'accueil</a>
-            <div class="page-header">
-                <h1>Domotique et Maison Connectée</h1>
-                <p>Transformez votre habitat en maison intelligente</p>
+        <!-- Télésurveillance -->
+        <section class="steps-section">
+            <div class="container">
+                <h2 class="section-title">Chaque alerte est traitée, jour et nuit</h2>
+                <p class="section-intro">Votre alarme est reliée à un centre de télésurveillance. Voici ce qui se passe en cas d'alerte.</p>
+                <ol class="steps">
+                    <li><span class="step-num">1</span><h3>Alerte reçue</h3><p>Un opérateur certifié reçoit immédiatement l'alarme, 24h/24 et 7j/7.</p></li>
+                    <li><span class="step-num">2</span><h3>Levée de doute</h3><p>Images et écoute à distance pour confirmer s'il s'agit d'une vraie intrusion.</p></li>
+                    <li><span class="step-num">3</span><h3>Agent sur place</h3><p>Si l'intrusion est confirmée, un agent est envoyé sur les lieux.</p></li>
+                    <li><span class="step-num">4</span><h3>Forces de l'ordre</h3><p>Les forces de l'ordre sont alertées pour une intervention rapide.</p></li>
+                </ol>
             </div>
-            <div class="service-detail">
-                <div class="image-container">
-                    <img src="images/domotique.jpg" alt="Système domotique moderne" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="placeholder-text">
-                        📸 Photo : Système domotique en action<br>
-                        Nom du fichier : domotique.jpg<br>
-                        Exemple : Tablette de contrôle, éclairage automatisé<br>
-                        (Dimensions recommandées : 1200x300px)
-                    </div>
-                </div>
-                <h2>Solutions Domotiques Sur Mesure</h2>
-                <p>La domotique révolutionne votre quotidien en automatisant et connectant tous les équipements de votre maison. Confort, sécurité et économies d'énergie sont au rendez-vous avec nos solutions personnalisées.</p>
-                
-                <div class="service-features">
-                    <div class="feature">
-                        <h4>Éclairage Intelligent</h4>
-                        <p>Gestion automatique et programmable de tous vos éclairages avec variation d'intensité.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Chauffage Connecté</h4>
-                        <p>Thermostat intelligent pour optimiser votre confort et réduire vos factures.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Volets et Stores</h4>
-                        <p>Automatisation de vos volets roulants et stores avec programmation horaire.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Sécurité Intégrée</h4>
-                        <p>Caméras, détecteurs et alarmes connectés à votre système central.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Contrôle à Distance</h4>
-                        <p>Pilotage complet via smartphone ou tablette, où que vous soyez.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Scénarios Personnalisés</h4>
-                        <p>Création de scénarios automatiques selon vos habitudes de vie.</p>
-                    </div>
-                </div>
-                <p style="margin-top: 2rem;"><strong>Technologies utilisées :</strong> Systèmes KNX, Z-Wave, Wi-Fi, compatibles avec Alexa et Google Home.</p>
-            </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Page Alarme et Sécurité -->
-    <div id="alarme" class="page-content">
-        <div class="container">
-            <a href="#" onclick="showPage('home')" class="back-button">← Retour à l'accueil</a>
-            <div class="page-header">
-                <h1>Systèmes d'Alarme et Sécurité</h1>
-                <p>Protection complète de votre domicile</p>
+        <!-- NF&A2P -->
+        <section class="split-section">
+            <div class="container split">
+                <div class="split-text">
+                    <h2>La certification NF&amp;A2P, gage de qualité</h2>
+                    <p>NF&amp;A2P est une marque de qualité française délivrée conjointement par <strong>AFNOR Certification</strong> et le <strong>CNPP</strong>. Elle garantit la fiabilité et la résistance des équipements de sécurité.</p>
+                    <p>Elle est exigée par la plupart des compagnies d'assurance : un matériel certifié, c'est une protection reconnue et un dossier plus serein en cas de sinistre.</p>
+                    <a href="alarme-video-surveillance/" class="cta-button">En savoir plus</a>
+                </div>
+                <div class="split-image">
+                    <img src="images/alarme.jpg" alt="Clavier d'alarme et centrale de sécurité" loading="lazy">
+                </div>
             </div>
-            <div class="service-detail">
-                <div class="image-container">
-                    <img src="images/alarme.jpg" alt="Système de sécurité moderne" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="placeholder-text">
-                        📸 Photo : Système de sécurité moderne<br>
-                        Nom du fichier : alarme.jpg<br>
-                        Exemple : Clavier d'alarme, détecteurs, caméra<br>
-                        (Dimensions recommandées : 1200x300px)
-                    </div>
-                </div>
-                <h2>Solutions de Sécurité Avancées</h2>
-                <p>Protégez efficacement votre famille et vos biens avec nos systèmes d'alarme et de sécurité dernière génération. Installation professionnelle et maintenance assurées pour une tranquillité d'esprit totale.</p>
-                
-                <div class="service-features">
-                    <div class="feature">
-                        <h4>Alarme Anti-Intrusion</h4>
-                        <p>Détecteurs de mouvement et d'ouverture avec centrale d'alarme connectée.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Vidéosurveillance</h4>
-                        <p>Caméras HD avec vision nocturne et enregistrement sur serveur local ou cloud.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Contrôle d'Accès</h4>
-                        <p>Digicode, badges RFID, interphone vidéo pour sécuriser vos entrées.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Détection Incendie</h4>
-                        <p>Détecteurs de fumée interconnectés et alertes automatiques.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Télésurveillance</h4>
-                        <p>Connexion à un centre de télésurveillance pour intervention rapide.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Application Mobile</h4>
-                        <p>Surveillance et contrôle en temps réel depuis votre smartphone.</p>
-                    </div>
-                </div>
-                <p style="margin-top: 2rem;"><strong>Certification :</strong> Matériel certifié NF&A2P et installation conforme aux normes de sécurité.</p>
+        </section>
 
-                <div class="feature" style="margin-top: 2rem; border-left-color: #ffd700;">
-                    <h4>📍 Résidence d'exception à Marseille ?</h4>
-                    <p>Découvrez notre offre dédiée d'installation d'alarmes sans fil haut de gamme <strong>Daitem</strong> pour Marseille et ses environs (Cassis, Aubagne, Aix-en-Provence...).<br>
-                    <a href="alarme-marseille/" style="color: #667eea; font-weight: 600; text-decoration: underline;">→ Alarme Marseille : installation Daitem sur-mesure</a></p>
+        <!-- Solutions -->
+        <section class="services alt">
+            <div class="container">
+                <h2 class="section-title">Nos solutions de sécurité</h2>
+                <div class="services-grid four">
+                    <a class="service-card as-link" href="alarme-video-surveillance/#alarme">
+                        <div class="feature-logo"><img src="images/logos/alarme-anti-intrusion.png" alt="Symbole alarme anti-intrusion" loading="lazy"></div>
+                        <h3>Alarme anti-intrusion</h3>
+                        <p>Centrale, détecteurs d'ouverture et de mouvement, sirènes, claviers : une protection sans fil complète, dimensionnée pour votre logement.</p>
+                    </a>
+                    <a class="service-card as-link" href="alarme-video-surveillance/#video">
+                        <div class="feature-logo"><img src="images/logos/videosurveillance.png" alt="Caméra de vidéosurveillance" loading="lazy"></div>
+                        <h3>Vidéosurveillance</h3>
+                        <p>Caméras intérieures et extérieures compactes, vision nocturne, levée de doute vidéo et consultation depuis votre smartphone.</p>
+                    </a>
+                    <a class="service-card as-link" href="alarme-video-surveillance/#telesurveillance">
+                        <div class="feature-logo"><img src="images/logos/telesurveillance.jpg" alt="Opérateur de télésurveillance devant ses écrans" loading="lazy"></div>
+                        <h3>Télésurveillance</h3>
+                        <p>Un centre d'opérateurs certifiés veille sur votre domicile 24h/24 et déclenche la bonne intervention.</p>
+                    </a>
+                    <a class="service-card as-link" href="alarme-video-surveillance/#maintenance">
+                        <div class="feature-logo"><img src="images/logos/maintenance.png" alt="Outils de maintenance" loading="lazy"></div>
+                        <h3>Maintenance</h3>
+                        <p>Contrôles, remplacement de piles et de pièces, mises à jour : votre système reste fiable dans la durée.</p>
+                    </a>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Page Bornes de Recharge -->
-    <div id="bornes" class="page-content">
-        <div class="container">
-            <a href="#" onclick="showPage('home')" class="back-button">← Retour à l'accueil</a>
-            <div class="page-header">
-                <h1>Bornes de Recharge Véhicules Électriques</h1>
-                <p>Solutions de recharge à domicile et en entreprise</p>
-            </div>
-            <div class="service-detail">
-                <div class="image-container">
-                    <img src="images/bornes.jpg" alt="Borne de recharge véhicule électrique" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="placeholder-text">
-                        📸 Photo : Borne de recharge installée<br>
-                        Nom du fichier : bornes.jpg<br>
-                        Exemple : Véhicule électrique en charge, borne murale<br>
-                        (Dimensions recommandées : 1200x300px)
-                    </div>
+        <!-- Alarme Marseille -->
+        <section class="secondary-section local-band">
+            <div class="container secondary">
+                <div>
+                    <h2>Votre alarme à Marseille et dans les communes limitrophes</h2>
+                    <p>Installation d'alarmes sans fil Daitem pour villas et appartements à Marseille, Cassis, La Ciotat, Aubagne, Allauch, Aix-en-Provence et Bandol.</p>
                 </div>
-                <h2>Installation de Bornes de Recharge</h2>
-                <p>Passez à l'électrique en toute sérénité avec nos solutions de recharge adaptées à vos besoins. Installation professionnelle de bornes de recharge résidentielles et professionnelles avec toutes les certifications requises.</p>
-                
-                <div class="service-features">
-                    <div class="feature">
-                        <h4>Bornes Résidentielles</h4>
-                        <p>Installation de wallbox 7kW à 22kW pour recharge rapide à domicile.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Solutions Entreprises</h4>
-                        <p>Bornes multiples pour flottes d'entreprise et places de stationnement.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Recharge Intelligente</h4>
-                        <p>Bornes connectées avec gestion des heures creuses et programmation.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Installation Complète</h4>
-                        <p>Étude électrique, renforcement si nécessaire, pose et mise en service.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Aides et Subventions</h4>
-                        <p>Accompagnement pour obtenir le crédit d'impôt IRVE et aides locales.</p>
-                    </div>
-                    <div class="feature">
-                        <h4>Maintenance</h4>
-                        <p>Contrat de maintenance préventive et dépannage rapide.</p>
-                    </div>
-                </div>
-                <p style="margin-top: 2rem;"><strong>Certification IRVE :</strong> Installateur qualifié IRVE (Infrastructure de Recharge pour Véhicules Électriques) pour bénéficier des aides publiques.</p>
+                <a href="alarme-marseille/" class="cta-secondary dark">Alarme Marseille →</a>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Footer -->
+        <section class="gallery-section" id="realisations">
+            <div class="container">
+                <h2 class="section-title">Nos réalisations</h2>
+                <p class="section-intro">Quelques installations réalisées chez nos clients : des équipements discrets, posés proprement.</p>
+                <div class="gallery">
+                    <figure class="gallery-item">
+                        <img src="images/realisations/camera-facade-villa.jpg" alt="Caméra dôme compacte, intégrée à la façade d'une villa." loading="lazy">
+                        <figcaption>Caméra dôme discrète en façade</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/realisations/camera-garage.jpg" alt="Caméra compacte surveillant l'accès au garage." loading="lazy">
+                        <figcaption>Caméra au-dessus du garage</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/realisations/clavier-exterieur.jpg" alt="Clavier de commande posé à l'extérieur, au niveau de l'accès." loading="lazy">
+                        <figcaption>Clavier extérieur</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/realisations/detecteur-entree.jpg" alt="Détecteur extérieur à l'entrée de la villa, discret sur la façade." loading="lazy">
+                        <figcaption>Détecteur d'entrée</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Électricité générale -->
+        <section class="secondary-section">
+            <div class="container secondary">
+                <div>
+                    <h2>Aussi : électricité générale, domotique et bornes de recharge</h2>
+                    <p>Au-delà de la sécurité, nous réalisons vos installations électriques, vos projets de domotique et l'installation de bornes de recharge pour véhicules électriques.</p>
+                </div>
+                <a href="electricite/" class="cta-secondary dark">Voir ces services →</a>
+            </div>
+        </section>
+
+        <!-- Appel final -->
+        <section class="final-cta">
+            <div class="container">
+                <h2>Parlons de la sécurité de votre domicile</h2>
+                <p>Étude personnalisée et devis gratuits, sans engagement.</p>
+                <a href="tel:+33670234074" class="cta-button">📞 06 70 23 40 74</a>
+            </div>
+        </section>
+    </main>
+
     <footer id="contact">
         <div class="footer-content">
             <h3>Contactez-nous</h3>
+            <p class="footer-lead">Étude de sécurité et devis gratuits. Réponse rapide.</p>
             <div class="contact-info">
                 <div class="contact-item">
                     <h4>📞 Téléphone</h4>
-                    <p>06 70 23 40 74</p>
+                    <p><a href="tel:+33670234074">06 70 23 40 74</a></p>
                 </div>
                 <div class="contact-item">
                     <h4>📧 Email</h4>
-                    <p>contact@voltsystem.fr</p>
+                    <p><a href="mailto:contact@voltsystem.fr">contact@voltsystem.fr</a></p>
                 </div>
                 <div class="contact-item">
                     <h4>📍 Zone d'intervention</h4>
@@ -338,7 +267,12 @@
                     <p>Lun-Ven : 8h-18h<br>Urgences 24h/7j</p>
                 </div>
             </div>
-            <p style="margin-top: 2rem; opacity: 0.7;">&copy; 2025 Voltsystem - Électricien Professionnel. Tous droits réservés.</p>
+            <p class="footer-links">
+                <a href="alarme-video-surveillance/">Alarme &amp; Vidéosurveillance</a> ·
+                <a href="alarme-marseille/">Alarme Marseille</a> ·
+                <a href="electricite/">Électricité, Domotique &amp; Bornes</a>
+            </p>
+            <p style="margin-top: 1.5rem; opacity: 0.7;">&copy; 2025 Voltsystem - Installateur d'alarmes et de vidéosurveillance. Tous droits réservés.</p>
         </div>
     </footer>
 
